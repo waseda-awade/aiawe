@@ -5,8 +5,8 @@
 ### Admin (`superuser`)
 
 - [ ] Login with the default admin account:
-  - email: `admin@example.com`
-  - password: `Waseda2025`
+  - email: `<set in .envs/.production/.secrets>`
+  - password: `<set in .envs/.production/.secrets>`
 - [ ] Create a new admin account with your own email address
 - [ ] Delete the default admin account
 
